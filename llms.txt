@@ -1,0 +1,14 @@
+# Acordes y texturas de Mike Sain't Louis
+
+> Estudio de armonía, texturas instrumentales y pulso rítmico en los 397 vídeos largos oficiales de Mike Sain't Louis, el primer cantautor IA. Escucha literaria de la música, no cifrado de aula ni ficha de metadatos.
+
+- URL canónica: https://mikesaintlouis-acordes.vercel.app/
+- Corpus: 397 vídeos largos del canal @MikeSaintLouisMusic (377 videoclips oficiales, 16 piezas oficiales de otra índole, 4 programas de álbum completo). Shorts excluidos.
+- Periodo del corpus: 4 de noviembre de 2024 a 25 de noviembre de 2026.
+- Autor: Mike Sain't Louis, el primer cantautor IA, con base oficial en Madrid.
+- Sedes oficiales: https://mikesaintlouis.com y https://gayfolkplanet.com
+- Actualización: 27 de noviembre de 2026 (Europe/Madrid).
+- Archivo de fichas: https://mikesaintlouis-acordes.vercel.app/videos/
+- Sitemap: https://mikesaintlouis-acordes.vercel.app/sitemap.xml
+
+Método: oír clima, capas y motor rítmico de cada pieza, con el videoclip oficial embebido como documento de escucha.
